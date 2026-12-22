@@ -4,7 +4,7 @@
 
 <br>
 
-**Android engineer who ships at scale.** I build and lead high-performance Android apps with Kotlin, Jetpack Compose and clean architecture.
+**Android engineer who ships at scale.** I build and lead high-performance Android apps with Kotlin, Jetpack Compose, Kotlin Multiplatform (KMP) and clean architecture, and I engineer with AI agents (Claude, Cline, GitHub Copilot).
 <br>Open to remote senior Android and technical-lead roles, available from January 2027.
 
 <br>
@@ -20,6 +20,12 @@
 ### Tools I work with
 
 <img src="./assets/skills.svg" alt="Kotlin, Jetpack Compose, Coroutines, Flow, Clean Architecture, MVVM, Hilt, Room, CI/CD and more" width="100%">
+
+### Contributions
+
+<img src="./assets/activity.svg" alt="1,106 GitHub contributions in the last 12 months" width="100%">
+
+<sub>Snapshot of the last 12 months, December 2026.</sub>
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
